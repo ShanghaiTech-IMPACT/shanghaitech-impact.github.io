@@ -223,4 +223,24 @@ author = {Yulong Dou and Han Wu and Changjian Li and Chen Wang and Tong Yang and
         page = {44 -- 53}
 }</code></pre>
     </div>
+    <div class="dataset-item" id="celda-plus">
+        <h2>05 CephaAdoAdu46/201 Datasets (CeLDA+)</h2>
+        <p>CeLDA+ introduces two multi-center cephalometric benchmark datasets with a combined total of 2,950 lateral cephalograms from adolescent and adult patients:</p>
+        <ul>
+            <li><strong>CephaAdoAdu46:</strong> 46 annotated landmarks per image. <a href="https://github.com/ShanghaiTech-IMPACT/CeLDA_plus/blob/master/data/46pts_definition.json">Landmark definitions</a></li>
+            <li><strong>CephaAdoAdu201:</strong> 201 annotated landmarks per image. <a href="https://github.com/ShanghaiTech-IMPACT/CeLDA_plus/blob/master/data/201pts_definition.json">Landmark definitions</a></li>
+        </ul>
+        <p><strong>Release status:</strong> Both datasets have been released and are available for non-commercial academic research by application. Please follow the application process above. Download access will be provided after approval.</p>
+        <p>[<a href="https://www.sciencedirect.com/science/article/pii/S1361841526003993">paper</a>] [<a href="https://github.com/ShanghaiTech-IMPACT/CeLDA_plus">code</a>]</p>
+        <p><strong>Reference:</strong></p>
+        <pre><code>@article{wu2026celdaplus,
+title={CeLDA+: Prototypical learning for age-robust cephalometric landmark detection},
+author={Wu, Han and Jia, Wei and Mei, Lanzhuju and Yang, Tong and Zhu, Min and Li, Haizhen and Wang, Chong and Shen, Dinggang and Cui, Zhiming},
+journal={Medical Image Analysis},
+pages={104330},
+year={2026},
+doi={10.1016/j.media.2026.104330},
+url={https://www.sciencedirect.com/science/article/pii/S1361841526003993}
+}</code></pre>
+    </div>
 </div>
