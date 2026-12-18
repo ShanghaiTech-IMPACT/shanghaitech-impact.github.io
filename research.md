@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Research
-share-description: "Research at the IMPACT Lab, ShanghaiTech University: medical image computing, image reconstruction (CBCT/DSA/PET-CT), and digital dentistry, with representative publications."
+share-description: "Research at the IMPACT Lab, ShanghaiTech University: digital dentistry, medical image computing, reconstruction and generation, and brain-computer interface (BCI), with representative publications."
 ---
 
 <style>
@@ -38,6 +38,9 @@ share-description: "Research at the IMPACT Lab, ShanghaiTech University: medical
         grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 16px;
         margin: 18px 0 6px;
+    }
+    .rep-grid-2 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
     .rep-card {
         border: 1px solid #e5e9ee;
@@ -92,7 +95,8 @@ share-description: "Research at the IMPACT Lab, ShanghaiTech University: medical
         .research-section {
             padding: 22px 18px;
         }
-        .rep-grid {
+        .rep-grid,
+        .rep-grid-2 {
             grid-template-columns: 1fr;
         }
         .rep-card img {
@@ -101,88 +105,16 @@ share-description: "Research at the IMPACT Lab, ShanghaiTech University: medical
     }
 </style>
 
-<div class="research-section" id="medical-image-computing">
-    <h2>Medical Image Computing</h2>
-    <p>We develop learning-based methods for segmentation, landmark detection, and localization across CT, CBCT, MRI, and X-ray images, with a particular focus on robustness when annotations are scarce — including semi-supervised, cross-domain, and prototype-based learning. Beyond methodology, we validate our systems in multi-center clinical studies with close clinical collaborators.</p>
-    <div class="rep-grid">
-        <div class="rep-card">
-            <img src="/assets/img/publications/2026_CeLDA_plus.png" alt="CeLDA+ cephalometric landmark detection framework" loading="lazy">
-            <div class="rep-info">
-                <div class="rep-title">CeLDA+: Prototypical Learning for Age-Robust Cephalometric Landmark Detection</div>
-                <div class="rep-venue">MedIA, 2026</div>
-                <div class="rep-links">[<a href="https://www.sciencedirect.com/science/article/pii/S1361841526003993">paper</a>] [<a href="https://github.com/ShanghaiTech-IMPACT/CeLDA_plus">code</a>]</div>
-            </div>
-        </div>
-        <div class="rep-card">
-            <img src="/assets/img/publications/2025_DuCiSC.png" alt="DuCiSC semi-supervised segmentation framework" loading="lazy">
-            <div class="rep-info">
-                <div class="rep-title"><a href="https://ieeexplore.ieee.org/abstract/document/11104231">Dual Cross-image Semantic Consistency with Self-aware Pseudo Labeling for Semi-supervised Medical Image Segmentation</a></div>
-                <div class="rep-venue">IEEE TMI, 2025</div>
-                <div class="rep-links">[<a href="https://ieeexplore.ieee.org/abstract/document/11104231">paper</a>] [<a href="https://github.com/ShanghaiTech-IMPACT/DuCiSC/">code</a>]</div>
-            </div>
-        </div>
-        <div class="rep-card">
-            <img src="/assets/img/publications/2026_SemiEchoTracker.png" alt="Semi-supervised landmark tracking in echocardiography video" loading="lazy">
-            <div class="rep-info">
-                <div class="rep-title"><a href="https://doi.org/10.1109/TMI.2026.3651389">Semi-Supervised Landmark Tracking in Echocardiography Video via Spatial-Temporal Co-Training and Perception-Aware Attention</a></div>
-                <div class="rep-venue">IEEE TMI, 2026</div>
-                <div class="rep-links">[<a href="https://doi.org/10.1109/TMI.2026.3651389">paper</a>] [<a href="https://github.com/Fitz-Fitz/SemiEchoTracker">code</a>]</div>
-            </div>
-        </div>
-    </div>
-    <p class="rep-more">More in <a href="/publications/">Publications</a>.</p>
-</div>
-
-<div class="research-section" id="image-reconstruction">
-    <h2>Image Reconstruction</h2>
-    <p>We study learning-based reconstruction for CBCT, DSA, and PET/CT — recovering high-quality 3D and 4D structures from sparse-view, low-dose, or artifact-corrupted acquisitions. Our recent work builds on implicit neural representations, radiative Gaussian splatting for dynamic vessel reconstruction, and 3D diffusion models for controllable, high-fidelity medical image generation.</p>
-    <div class="rep-grid">
-        <div class="rep-card">
-            <img src="/assets/img/publications/2026_VPAL.png" alt="Vessel probability guided attenuation learning for DSA reconstruction" loading="lazy">
-            <div class="rep-info">
-                <div class="rep-title"><a href="https://www.sciencedirect.com/science/article/pii/S136184152600157X?via=ihub">3D Vessel Reconstruction from Sparse-View Dynamic DSA Images via Vessel Probability Guided Attenuation Learning</a></div>
-                <div class="rep-venue">MedIA, 2026</div>
-                <div class="rep-links">[<a href="https://www.sciencedirect.com/science/article/pii/S136184152600157X?via=ihub">paper</a>] [<a href="https://github.com/ShanghaiTech-IMPACT/VPAL">code</a>]</div>
-            </div>
-        </div>
-        <div class="rep-card">
-            <img src="/assets/img/publications/2024_cbct_reconstruction.png" alt="Geometry-aware attenuation learning for sparse-view CBCT reconstruction" loading="lazy">
-            <div class="rep-info">
-                <div class="rep-title"><a href="https://ieeexplore.ieee.org/abstract/document/10705334">Geometry-Aware Attenuation Learning for Sparse-View CBCT Reconstruction</a></div>
-                <div class="rep-venue">IEEE TMI, 2024</div>
-                <div class="rep-links">[<a href="https://ieeexplore.ieee.org/abstract/document/10705334">paper</a>] [<a href="https://github.com/ShanghaiTech-IMPACT/Geometry-Aware-Attenuation-Learning-for-Sparse-View-CBCT-Reconstruction">code</a>]</div>
-            </div>
-        </div>
-        <div class="rep-card">
-            <img src="/assets/img/publications/2024_3DMedDiffusion.png" alt="3D MedDiffusion medical image generation" loading="lazy">
-            <div class="rep-info">
-                <div class="rep-title"><a href="https://arxiv.org/abs/2412.13059">3D MedDiffusion: A 3D Medical Diffusion Model for Controllable and High-quality Medical Image Generation</a></div>
-                <div class="rep-venue">IEEE TMI, 2025</div>
-                <div class="rep-links">[<a href="https://arxiv.org/abs/2412.13059">paper</a>] [<a href="https://github.com/ShanghaiTech-IMPACT/3D-MedDiffusion/">code</a>]</div>
-            </div>
-        </div>
-    </div>
-    <p class="rep-more">More in <a href="/publications/">Publications</a>.</p>
-</div>
-
 <div class="research-section" id="digital-dentistry">
     <h2>Digital Dentistry</h2>
-    <p>We build full-stack AI for digital dentistry: tooth and alveolar bone segmentation from CBCT, clinical knowledge-informed tooth alignment for orthodontic planning, 3D teeth reconstruction from intra-oral photographs, and automated diagnosis of periodontal disease and dental caries. This line of work is carried out with close clinical collaborators and has produced several open benchmarks — CBCT segmentation, cephalometric landmarks (CephAdoAdu), tooth alignment, and caries detection (DVCT) — released on our <a href="/dataset/">Dataset</a> page.</p>
+    <p>We build full-stack AI for digital dentistry: tooth and alveolar bone segmentation from CBCT, clinical knowledge-informed tooth alignment for orthodontic planning, automated 3D dental crown restoration, 3D teeth reconstruction from intra-oral photographs, and automated diagnosis of periodontal disease and dental caries. This line of work is carried out with close clinical collaborators and has produced several open benchmarks — CBCT segmentation, cephalometric landmarks (CephAdoAdu), tooth alignment, and caries detection (DVCT) — released on our <a href="/dataset/">Dataset</a> page.</p>
     <div class="rep-grid">
         <div class="rep-card">
-            <img src="/assets/img/publications/2022_NC.png" alt="Fully automatic tooth and alveolar bone segmentation system" loading="lazy">
+            <img src="/assets/img/publications/2026_DentalGEN.png" alt="DentalGEN controllable generative AI framework for automated dental crown restoration" loading="lazy">
             <div class="rep-info">
-                <div class="rep-title"><a href="https://www.nature.com/articles/s41467-022-29637-2.pdf">A Fully Automatic AI System for Tooth and Alveolar Bone Segmentation from Cone-beam CT Images</a></div>
-                <div class="rep-venue">Nature Communications, 2022</div>
-                <div class="rep-links">[<a href="https://www.nature.com/articles/s41467-022-29637-2.pdf">paper</a>] [<a href="https://github.com/ErdanC/Tooth-and-alveolar-bone-segmentation-from-CBCT">code</a>]</div>
-            </div>
-        </div>
-        <div class="rep-card">
-            <img src="/assets/img/publications/2025_tooth_alignment.png" alt="CLIK-Diffusion tooth alignment" loading="lazy">
-            <div class="rep-info">
-                <div class="rep-title"><a href="https://www.sciencedirect.com/science/article/pii/S1361841525002932?dgcid=author">CLIK-Diffusion: Clinical Knowledge-informed Diffusion Model for Tooth Alignment</a></div>
-                <div class="rep-venue">MedIA, 2025</div>
-                <div class="rep-links">[<a href="https://www.sciencedirect.com/science/article/pii/S1361841525002932?dgcid=author">paper</a>] [<a href="https://github.com/ShanghaiTech-IMPACT/CLIK-Diffusion">code</a>]</div>
+                <div class="rep-title"><a href="https://www.nature.com/articles/s41746-026-03236-7">DentalGEN: A Large-scale Controllable Generative AI Framework for Automated Dental Crown Restoration</a></div>
+                <div class="rep-venue">npj Digital Medicine, 2026</div>
+                <div class="rep-links">[<a href="https://www.nature.com/articles/s41746-026-03236-7">paper</a>]</div>
             </div>
         </div>
         <div class="rep-card">
@@ -193,6 +125,86 @@ share-description: "Research at the IMPACT Lab, ShanghaiTech University: medical
                 <div class="rep-links">[<a href="https://www.sciencedirect.com/science/article/pii/S2666379125002599">paper</a>]</div>
             </div>
         </div>
+        <div class="rep-card">
+            <img src="/assets/img/publications/2022_NC.png" alt="Fully automatic tooth and alveolar bone segmentation system" loading="lazy">
+            <div class="rep-info">
+                <div class="rep-title"><a href="https://www.nature.com/articles/s41467-022-29637-2.pdf">A Fully Automatic AI System for Tooth and Alveolar Bone Segmentation from Cone-beam CT Images</a></div>
+                <div class="rep-venue">Nature Communications, 2022</div>
+                <div class="rep-links">[<a href="https://www.nature.com/articles/s41467-022-29637-2.pdf">paper</a>] [<a href="https://github.com/ErdanC/Tooth-and-alveolar-bone-segmentation-from-CBCT">code</a>]</div>
+            </div>
+        </div>
     </div>
     <p class="rep-more">More in <a href="/publications/">Publications</a> · Open benchmarks in <a href="/dataset/">Dataset</a>.</p>
+</div>
+
+<div class="research-section" id="medical-image-computing-reconstruction-generation">
+    <h2>Medical Image Computing, Reconstruction &amp; Generation</h2>
+    <p>We develop learning-based methods spanning medical image computing, reconstruction, and 3D generation. In computing, we focus on segmentation, landmark detection, and video tracking across CT, CBCT, MRI, ultrasound, and X-ray images — emphasizing label efficiency and robustness via semi-supervised, cross-domain, and prototype-based learning. In reconstruction, we recover high-quality 3D and 4D anatomy from sparse-view, low-dose, or artifact-corrupted CBCT, DSA, and PET/CT acquisitions using implicit neural representations and radiative Gaussian splatting. In generation, we build 3D diffusion and implicit triplane/flow models for controllable, high-fidelity medical image synthesis and surgical planning.</p>
+    <div class="rep-grid">
+        <div class="rep-card">
+            <img src="/assets/img/publications/2026_CeLDA_plus.png" alt="CeLDA+ cephalometric landmark detection framework" loading="lazy">
+            <div class="rep-info">
+                <div class="rep-title"><a href="https://www.sciencedirect.com/science/article/pii/S1361841526003993">CeLDA+: Prototypical Learning for Age-Robust Cephalometric Landmark Detection</a></div>
+                <div class="rep-venue">MedIA, 2026</div>
+                <div class="rep-links">[<a href="https://www.sciencedirect.com/science/article/pii/S1361841526003993">paper</a>] [<a href="https://github.com/ShanghaiTech-IMPACT/CeLDA_plus">code</a>]</div>
+            </div>
+        </div>
+        <div class="rep-card">
+            <img src="/assets/img/publications/2026_VPAL.png" alt="Vessel probability guided attenuation learning for DSA reconstruction" loading="lazy">
+            <div class="rep-info">
+                <div class="rep-title"><a href="https://www.sciencedirect.com/science/article/pii/S136184152600157X?via=ihub">3D Vessel Reconstruction from Sparse-View Dynamic DSA Images via Vessel Probability Guided Attenuation Learning</a></div>
+                <div class="rep-venue">MedIA, 2026</div>
+                <div class="rep-links">[<a href="https://www.sciencedirect.com/science/article/pii/S136184152600157X?via=ihub">paper</a>] [<a href="https://github.com/ShanghaiTech-IMPACT/VPAL">code</a>]</div>
+            </div>
+        </div>
+        <div class="rep-card">
+            <img src="/assets/img/publications/2024_3DMedDiffusion.png" alt="3D MedDiffusion medical image generation" loading="lazy">
+            <div class="rep-info">
+                <div class="rep-title"><a href="https://doi.org/10.1109/TMI.2025.3585372">3D MedDiffusion: A 3D Medical Diffusion Model for Controllable and High-quality Medical Image Generation</a></div>
+                <div class="rep-venue">IEEE TMI, 2025</div>
+                <div class="rep-links">[<a href="https://doi.org/10.1109/TMI.2025.3585372">paper</a>] [<a href="https://github.com/ShanghaiTech-IMPACT/3D-MedDiffusion/">code</a>]</div>
+            </div>
+        </div>
+    </div>
+    <p class="rep-more">More in <a href="/publications/">Publications</a>.</p>
+</div>
+
+<div class="research-section" id="brain-computer-interface">
+    <h2>Brain-Computer Interface (BCI)</h2>
+    <p>We investigate machine learning and foundation models for brain-computer interfaces (BCI) and computational neuroimaging, focusing on invariance-oriented pre-training for broad-spectrum EEG representation learning and cross-modality fMRI–EEG knowledge transfer. Our methods bridge multiscale spatial brain network organization with multiband electrophysiological dynamics to enable robust single-modality decoding across signal-level, brain-state, and brain-health tasks, including multicenter neurological disorder and Alzheimer's disease diagnosis.</p>
+    <div class="rep-grid rep-grid-2">
+        <div class="rep-card">
+            <img src="/assets/img/publications/2026_EEG_FM.png" alt="Invariance-oriented EEG foundation model overview" loading="lazy">
+            <div class="rep-info">
+                <div class="rep-title"><a href="https://arxiv.org/abs/2608.24597">Taming Foundation Model with Invariance-Oriented Pre-Training for Broad-Spectrum EEG Analysis Across Signal-Level, Brain-State, and Brain-Health Tasks</a></div>
+                <div class="rep-venue">arXiv, 2026</div>
+                <div class="rep-links">[<a href="https://arxiv.org/abs/2608.24597">arXiv</a>]</div>
+            </div>
+        </div>
+        <div class="rep-card">
+            <img src="/assets/img/publications/2026_FE_KTNet.png" alt="FE-KTNet cross-modality fMRI-EEG knowledge transfer framework" loading="lazy">
+            <div class="rep-info">
+                <div class="rep-title"><a href="https://doi.org/10.1109/TMI.2026.3754829">Cross-modality Knowledge Transfer Between fMRI and EEG for Improved Single-modality Alzheimer's Disease Diagnosis</a></div>
+                <div class="rep-venue">IEEE TMI, 2026</div>
+                <div class="rep-links">[<a href="https://doi.org/10.1109/TMI.2026.3754829">paper</a>] [<a href="https://github.com/yizhixiaolinya/Code-TMI2026_fMRI-EEG">code</a>]</div>
+            </div>
+        </div>
+        <div class="rep-card">
+            <img src="/assets/img/publications/2026_CMD_AD.png" alt="CMD-AD cross-modality distillation from fMRI-EEG overview" loading="lazy">
+            <div class="rep-info">
+                <div class="rep-title"><a href="https://doi.org/10.1007/978-3-032-38098-2_17">CMD-AD: Cross-Modality Distillation from fMRI-EEG for Single-Modality Alzheimer's Disease Diagnosis</a></div>
+                <div class="rep-venue">MICCAI, 2026</div>
+                <div class="rep-links">[<a href="https://doi.org/10.1007/978-3-032-38098-2_17">paper</a>] [<a href="https://github.com/yizhixiaolinya/Code-TMI2026_fMRI-EEG">code</a>]</div>
+            </div>
+        </div>
+        <div class="rep-card">
+            <img src="/assets/img/publications/2026_Bridging_EEG_fMRI.png" alt="Bridging EEG to fMRI semi-supervised functional connectivity translation framework" loading="lazy">
+            <div class="rep-info">
+                <div class="rep-title"><a href="https://doi.org/10.1007/978-3-032-38239-9_12">Bridging EEG to fMRI: Semi-supervised Functional Connectivity Translation via Latent Alignment</a></div>
+                <div class="rep-venue">MICCAI, 2026</div>
+                <div class="rep-links">[<a href="https://doi.org/10.1007/978-3-032-38239-9_12">paper</a>]</div>
+            </div>
+        </div>
+    </div>
+    <p class="rep-more">More in <a href="/publications/">Publications</a>.</p>
 </div>

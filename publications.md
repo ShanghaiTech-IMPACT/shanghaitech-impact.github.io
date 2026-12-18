@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Selected Publications
-share-description: "Selected publications from the IMPACT Lab at ShanghaiTech University in medical image computing, reconstruction (CBCT/DSA/PET-CT), and digital dentistry."
+share-description: "Selected publications from the IMPACT Lab at ShanghaiTech University in digital dentistry, medical image computing, reconstruction and generation, and brain-computer interface (BCI)."
 ---
 
 Full publication list is available [here](https://scholar.google.com/citations?view_op=list_works&hl=en&user=uEd_TroAAAAJ&sortby=pubdate).
@@ -77,6 +77,24 @@ Full publication list is available [here](https://scholar.google.com/citations?v
 
 ## 2026
 <ul class="publications">
+        <li class="publication-item">
+            <img src="/assets/img/publications/2026_FE_KTNet.png" class="publication-img" loading="lazy" alt="Cross-modality knowledge transfer between fMRI and EEG for Alzheimer's disease diagnosis">
+            <div class="publication-content">
+                <div class="title">Cross-modality Knowledge Transfer Between fMRI and EEG for Improved Single-modality Alzheimer's Disease Diagnosis</div>
+                <p>Xin Lin, Yuxiao Liu, Wenfei Yu, Jiaxing Xu, Yulong Dou, Weiqi Li, Zhao Wu, Jiafan Qin, Xinyan Du, Jingjing Lin, Minhui Tan, Yuanzhe He, Feng Shi, Yansu Guo, <strong>Zhiming Cui</strong><sup>+</sup>, Dinggang Shen<sup>+</sup>.</p>
+                <p>IEEE Transactions on Medical Imaging (TMI), 2026.</p>
+                <p>[<a href="https://doi.org/10.1109/TMI.2026.3754829">paper</a>] [<a href="https://github.com/yizhixiaolinya/Code-TMI2026_fMRI-EEG">code</a>] <img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/yizhixiaolinya/Code-TMI2026_fMRI-EEG"></p>
+            </div>
+        </li>
+        <li class="publication-item">
+            <img src="/assets/img/publications/2026_ThinTubularSeg.png" class="publication-img" loading="lazy" alt="Anatomical prior-guided implicit segmentation of thin and tubular structures in CBCT images">
+            <div class="publication-content">
+                <div class="title">Anatomical Prior-guided Implicit Segmentation of Challenging Thin and Tubular Anatomical Structures in CBCT Images</div>
+                <p>Chenfan Xu, Zhentao Liu, Haoshen Wang, Siyu Chen, Jiepeng Wang, Guangying Song, <strong>Zhiming Cui</strong><sup>+</sup>.</p>
+                <p>Medical Image Analysis (MedIA), 2026.</p>
+                <p>[<a href="https://www.sciencedirect.com/science/article/pii/S1361841526004263">paper</a>]</p>
+            </div>
+        </li>
         <li class="publication-item" id="pub-celda-plus">
             <img src="/assets/img/publications/2026_CeLDA_plus.png" class="publication-img" loading="lazy" alt="CeLDA+ cephalometric landmark detection framework">
             <div class="publication-content">
@@ -84,6 +102,69 @@ Full publication list is available [here](https://scholar.google.com/citations?v
                 <p>Han Wu<sup>*</sup>, Wei Jia<sup>*</sup>, Lanzhuju Mei, Tong Yang, Min Zhu, Haizhen Li<sup>+</sup>, Chong Wang<sup>+</sup>, Dinggang Shen<sup>+</sup>, <strong>Zhiming Cui</strong><sup>+</sup>.</p>
                 <p>Medical Image Analysis (MedIA), 2026.</p>
                 <p>[<a href="https://www.sciencedirect.com/science/article/pii/S1361841526003993">paper</a>] [<a href="https://github.com/ShanghaiTech-IMPACT/CeLDA_plus">code</a>] <img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/ShanghaiTech-IMPACT/CeLDA_plus"></p>
+            </div>
+        </li>
+        <li class="publication-item">
+            <img src="/assets/img/publications/2026_DentalGEN.png" class="publication-img" loading="lazy" alt="DentalGEN controllable generative AI framework for automated dental crown restoration">
+            <div class="publication-content">
+                <div class="title">DentalGEN: A Large-scale Controllable Generative AI Framework for Automated Dental Crown Restoration</div>
+                <p>Jiamin Wu, Ying Liu, Yanning Chen, Yuqiang Zhang, Jiaying Gu, Yuan Liu, Mengxun Li, Wenping Wang, Yuanfei Fu, <strong>Zhiming Cui</strong><sup>+</sup>, James Kit Hon Tsoi<sup>+</sup>, Dinggang Shen<sup>+</sup>.</p>
+                <p>npj Digital Medicine, 2026.</p>
+                <p>[<a href="https://www.nature.com/articles/s41746-026-03236-7">paper</a>]</p>
+            </div>
+        </li>
+        <li class="publication-item">
+            <img src="/assets/img/publications/2026_MedTriFlow.png" class="publication-img" loading="lazy" alt="MedTriFlow resolution-agnostic 3D medical image generation with implicit triplane representation">
+            <div class="publication-content">
+                <div class="title">MedTriFlow: Efficient Resolution-Agnostic 3D Medical Image Generation with Implicit Triplane Representation</div>
+                <p>Chenfan Xu, Yulong Dou, Tao Luo, Qian Wang, <strong>Zhiming Cui</strong><sup>+</sup>.</p>
+                <p>International Conference on Medical Image Computing and Computer Assisted Intervention (MICCAI), 2026.</p>
+                <p>[<a href="https://doi.org/10.1007/978-3-032-38189-7_27">paper</a>] [<a href="https://github.com/ShanghaiTech-IMPACT/MedTriFlow">code</a>] <img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/ShanghaiTech-IMPACT/MedTriFlow"></p>
+            </div>
+        </li>
+        <li class="publication-item">
+            <img src="/assets/img/publications/2026_OrthoFlow.png" class="publication-img" loading="lazy" alt="OrthoFlow decoupled landmark prediction and image synthesis for orthodontic treatment outcome visualization">
+            <div class="publication-content">
+                <div class="title">OrthoFlow: Decoupled Landmark Prediction and Image Synthesis for Orthodontic Treatment Outcome Visualization</div>
+                <p>Leyuan Wang<sup>*</sup>, Yulong Dou<sup>*</sup>, Jiancheng Yang, Guangying Song, <strong>Zhiming Cui</strong><sup>+</sup>.</p>
+                <p>International Conference on Medical Image Computing and Computer Assisted Intervention (MICCAI), 2026.</p>
+                <p>[<a href="https://doi.org/10.1007/978-3-032-38189-7_34">paper</a>] [<a href="https://github.com/ShanghaiTech-IMPACT/OrthoFlow">code</a>] <img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/ShanghaiTech-IMPACT/OrthoFlow"></p>
+            </div>
+        </li>
+        <li class="publication-item">
+            <img src="/assets/img/publications/2026_DualTracerPET.png" class="publication-img" loading="lazy" alt="Kinetics-informed neural representation for dual-tracer dynamic PET separation">
+            <div class="publication-content">
+                <div class="title">Kinetics-Informed Neural Representation for Dual-Tracer Dynamic PET Separation</div>
+                <p>Xingyue Wang<sup>*</sup>, Qing Ye<sup>*</sup>, Ganglin Liang, Yihuan Lu, <strong>Zhiming Cui</strong><sup>+</sup>.</p>
+                <p>International Conference on Medical Image Computing and Computer Assisted Intervention (MICCAI), 2026.</p>
+                <p>[<a href="https://doi.org/10.1007/978-3-032-38179-8_24">paper</a>]</p>
+            </div>
+        </li>
+        <li class="publication-item">
+            <img src="/assets/img/publications/2026_GingivaCBCT.png" class="publication-img" loading="lazy" alt="Cross-surface representation learning for accurate gingiva prediction in CBCT">
+            <div class="publication-content">
+                <div class="title">Cross-Surface Representation Learning for Accurate Gingiva Prediction in CBCT</div>
+                <p>Lanzhuju Mei, Yuan Li, Han Wu, Wen Gu, Chong Wang, Maurizio Tonetti, <strong>Zhiming Cui</strong><sup>+</sup>, Dinggang Shen<sup>+</sup>.</p>
+                <p>International Conference on Medical Image Computing and Computer Assisted Intervention (MICCAI), 2026.</p>
+                <p>[<a href="https://doi.org/10.1007/978-3-032-38186-6_43">paper</a>]</p>
+            </div>
+        </li>
+        <li class="publication-item">
+            <img src="/assets/img/publications/2026_CMD_AD.png" class="publication-img" loading="lazy" alt="CMD-AD cross-modality distillation from fMRI-EEG for single-modality Alzheimer's disease diagnosis">
+            <div class="publication-content">
+                <div class="title">CMD-AD: Cross-Modality Distillation from fMRI-EEG for Single-Modality Alzheimer's Disease Diagnosis</div>
+                <p>Xin Lin<sup>*</sup>, Yuxiao Liu<sup>*</sup>, Wenfei Yu<sup>*</sup>, Yulong Dou, Weiqi Li, Minhui Tan, Yuanzhe He, <strong>Zhiming Cui</strong><sup>+</sup>, Dinggang Shen<sup>+</sup>.</p>
+                <p>International Conference on Medical Image Computing and Computer Assisted Intervention (MICCAI), 2026.</p>
+                <p>[<a href="https://doi.org/10.1007/978-3-032-38098-2_17">paper</a>] [<a href="https://github.com/yizhixiaolinya/Code-TMI2026_fMRI-EEG">code</a>] <img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/yizhixiaolinya/Code-TMI2026_fMRI-EEG"></p>
+            </div>
+        </li>
+        <li class="publication-item">
+            <img src="/assets/img/publications/2026_Bridging_EEG_fMRI.png" class="publication-img" loading="lazy" alt="Bridging EEG to fMRI semi-supervised functional connectivity translation via latent alignment">
+            <div class="publication-content">
+                <div class="title">Bridging EEG to fMRI: Semi-supervised Functional Connectivity Translation via Latent Alignment</div>
+                <p>Xiaoye Li, Weiqi Li, Jia Mi, Shijie Huang, Yuanzhe He, Xin Lin, <strong>Zhiming Cui</strong><sup>+</sup>, Dinggang Shen<sup>+</sup>.</p>
+                <p>International Conference on Medical Image Computing and Computer Assisted Intervention (MICCAI), 2026.</p>
+                <p>[<a href="https://doi.org/10.1007/978-3-032-38239-9_12">paper</a>]</p>
             </div>
         </li>
         <li class="publication-item">
@@ -191,6 +272,24 @@ Full publication list is available [here](https://scholar.google.com/citations?v
                 <p>Wei Jia, Han Wu, Lanzhuju Mei, Jiamin Wu, Minjiao Wang, <strong>Zhiming Cui</strong><sup>+</sup>.</p>
                 <p>Journal of Dentistry (JoD), 2025.</p>
                 <p>[<a href="https://www.sciencedirect.com/science/article/abs/pii/S0300571225002635" >paper</a>] [<a href="https://github.com/ShanghaiTech-IMPACT/FACE/">code</a>] <img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/ShanghaiTech-IMPACT/FACE"></p>
+            </div>
+        </li>
+        <li class="publication-item">
+            <img src="/assets/img/publications/2025_DVCTNet.png" class="publication-img" loading="lazy" alt="DVCTNet dual-view co-training framework for dental caries detection">
+            <div class="publication-content">
+                <div class="title">Adapting Foundation Model for Dental Caries Detection with Dual-View Co-Training</div>
+                <p>Tao Luo<sup>*</sup>, Han Wu<sup>*</sup>, Tong Yang, Dinggang Shen, <strong>Zhiming Cui</strong><sup>+</sup>.</p>
+                <p>International Conference on Medical Image Computing and Computer Assisted Intervention (MICCAI), 2025. <span style="color: red;">early accept</span></p>
+                <p>[<a href="https://doi.org/10.1007/978-3-032-05325-1_5">paper</a>] [<a href="https://arxiv.org/abs/2508.20813">arXiv</a>] [<a href="https://shanghaitech-impact.github.io/DVCTNet/">project page</a>] [<a href="https://github.com/ShanghaiTech-IMPACT/DVCTNet">code</a>] <img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/ShanghaiTech-IMPACT/DVCTNet"></p>
+            </div>
+        </li>
+        <li class="publication-item">
+            <img src="/assets/img/publications/2025_Mask2Surface.png" class="publication-img" loading="lazy" alt="Mask2Surface motion correction and super-resolution for cardiac surface reconstruction using latent diffusion">
+            <div class="publication-content">
+                <div class="title">Mask2Surface: Motion Correction and Super-Resolution for Cardiac Surface Reconstruction Using Latent Diffusion</div>
+                <p>Zichen Zhang, Zhentao Liu, Zeng Zhang, <strong>Zhiming Cui</strong><sup>+</sup>.</p>
+                <p>International Conference on Medical Image Computing and Computer Assisted Intervention (MICCAI), 2025. <span style="color: red;">early accept</span></p>
+                <p>[<a href="https://doi.org/10.1007/978-3-032-04937-7_32">paper</a>]</p>
             </div>
         </li>
         <li class="publication-item">
